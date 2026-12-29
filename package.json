@@ -1,0 +1,13 @@
+{
+  "name": "real-price",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Справжня ціна: що вигідніше купити і скільки насправді дає акція",
+  "packageManager": "pnpm@10.34.9",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8080 --directory site"
+  }
+}
