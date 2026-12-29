@@ -1,0 +1,3 @@
+# Commands an agent runs before it hands work over. Omitted steps are skipped.
+verification:
+  test: "pnpm test"

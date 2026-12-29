@@ -1,0 +1,9 @@
+# Codex is not installed, so Claude agents do every review.
+apiVersion: ai-sdlc.io/v1alpha1
+kind: ModelRouting
+metadata:
+  name: model-routing
+spec:
+  strength: [haiku, sonnet, opus, fable]
+  harness: claude
+  cells: {}
