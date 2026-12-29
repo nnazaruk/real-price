@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "ai-sdlc": {
+      "source": {
+        "source": "github",
+        "repo": "ai-sdlc-framework/ai-sdlc"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "ai-sdlc@ai-sdlc": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "files.watcherExclude": {
+    "**/.worktrees/**": true,
+    "**/node_modules/**": true
+  },
+  "search.exclude": {
+    "**/.worktrees/**": true,
+    "**/node_modules/**": true
+  },
+  "files.exclude": {
+    "**/.worktrees/**": true,
+    "**/node_modules/**": true
+  }
+}
